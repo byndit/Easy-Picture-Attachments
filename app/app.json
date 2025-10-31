@@ -1,0 +1,33 @@
+{
+    "id": "3ccb711e-1ffd-411e-9dfd-cc1fdfb8469a",
+    "name": "Easy Picture Attachments",
+    "publisher": "BEYONDIT GmbH",
+    "version": "2025.10.0.0",
+    "brief": "Easy Picture Attachments",
+    "description": "An application to add pictures using the device camera or from the device gallery as attachments to any record in Business Central.",
+    "privacyStatement": "https://beyondit.gmbh/en/privacy-policy/",
+    "EULA": "https://beyondit.gmbh/en/eula/",
+    "help": "https://beyondit.gmbh/en/help/",
+    "url": "https://beyondit.gmbh/",
+    "dependencies": [],
+    "screenshots": [],
+    "platform": "26.0.0.0",
+    "application": "26.0.0.0",
+    "idRanges": [
+        {
+            "from": 50700,
+            "to": 50710
+        }
+    ],
+    "resourceExposurePolicy": {
+        "allowDebugging": false,
+        "allowDownloadingSource": false,
+        "includeSourceInSymbolFile": false
+    },
+    "runtime": "15.0",
+    "features": [
+        "NoImplicitWith",
+        "TranslationFile"
+    ],
+    "target": "Cloud"
+}
